@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Totem Pop: six Minecraft PvP styles, live in 3D</title>
+<meta name="description" content="A fan site where six Minecraft PvP players fight in their own styles, with the game's real models, skins and weapons.">
+<meta name="theme-color" content="#ffd400">
+<link rel="icon" type="image/png" href="mc/item/totem_of_undying.png">
+<link rel="preload" href="fonts/climate.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#crystal">Skip to the styles</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="calls" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#top">Totem Pop</a>
+  <div>
+    <button class="glass pause" type="button">Pause</button>
+    <a class="glass" href="#pick">Pick a fight</a>
+  </div>
+</header>
+
+<div class="hud" aria-hidden="true">
+  <div class="side left"><b></b><span class="hearts"></span></div>
+  <i>vs</i>
+  <div class="side right"><b></b><span class="hearts"></span></div>
+</div>
+
+<main id="top">
+  <section class="hero" data-bg="#ffd400" data-ink="#120d00" data-mode="match">
+    <h1><span>Totem</span> <span>Pop</span></h1>
+    <p class="under">Six players. Six ways to fight. Scroll to meet them.</p>
+  </section>
+
+  <section class="style" id="crystal" data-bg="#c98bff" data-ink="#16002b" data-mode="demo" data-who="marlowww" data-foe="itzrealme">
+    <h2>Marlowww</h2>
+    <div class="panel glass">
+      <h3>Crystal</h3>
+      <p>Obsidian down. Crystal on top. Hit it. The blast does the work, and the next one is already placed.</p>
+      <ul class="kit"><li><img src="mc/item/end_crystal.png" alt="">End crystal</li><li><img src="mc/block/obsidian.png" alt="">Obsidian</li><li><img src="mc/item/ender_pearl.png" alt="">Ender pearl</li><li><img src="mc/item/totem_of_undying.png" alt="">Totem</li></ul>
+      <p class="src"><a href="https://www.youtube.com/watch?v=JOK8o3FQcds">Watch the real thing: 5 years of crystal PvP</a></p>
+    </div>
+  </section>
+
+  <section class="style" id="mace" data-bg="#ff4a3d" data-ink="#1f0000" data-mode="demo" data-who="clownpierce" data-foe="flamefrags">
+    <h2>ClownPierce</h2>
+    <div class="panel glass">
+      <h3>Mace</h3>
+      <p>A wind charge at the feet, straight up, then drop. The further the fall, the harder the smash.</p>
+      <ul class="kit"><li><img src="mc/item/mace.png" alt="">Mace</li><li><img src="mc/item/wind_charge.png" alt="">Wind charge</li><li><img src="mc/item/totem_of_undying.png" alt="">Totem</li></ul>
+      <p class="src"><a href="https://www.youtube.com/watch?v=bzcYhs-L0X0">Watch the real thing: Unleashing Lifesteal's Mace</a> <a href="https://www.mcpvphub.com/guides/mace-pvp-guide">How the mace works</a></p>
+    </div>
+  </section>
+
+  <section class="style" id="axe" data-bg="#63e83f" data-ink="#052400" data-mode="demo" data-who="dream" data-foe="marlowww">
+    <h2>Dream</h2>
+    <div class="panel glass">
+      <h3>Axe + shield</h3>
+      <p>Walk in behind the shield. Jump. Hit on the way down for 50% more damage. An axe also knocks out the other shield.</p>
+      <ul class="kit"><li><img src="mc/item/netherite_axe.png" alt="">Netherite axe</li><li><span class="shield"></span>Shield</li><li><img src="mc/item/water_bucket.png" alt="">Water bucket, for the landing</li></ul>
+      <p class="src"><a href="https://www.youtube.com/watch?v=hlTGjc7Gn04">Watch the real thing: the $100,000 duel</a> <a href="https://www.sportskeeda.com/minecraft/5-best-minecraft-manhunts-clutch-performed-dream">His water bucket clutches</a></p>
+    </div>
+  </section>
+
+  <section class="style" id="spear" data-bg="#ff9a1f" data-ink="#241000" data-mode="demo" data-who="flamefrags" data-foe="dream">
+    <h2>FlameFrags</h2>
+    <div class="panel glass">
+      <h3>Spear</h3>
+      <p>Back up, lower it and run. Speed is the damage. Then jab from just outside sword range.</p>
+      <ul class="kit"><li><img src="mc/item/netherite_spear.png" alt="">Netherite spear</li><li><img src="mc/item/totem_of_undying.png" alt="">Totem</li></ul>
+      <p class="src"><a href="https://www.youtube.com/watch?v=Wcgk8gEV334">Watch the real thing: trained by a spear master</a></p>
+    </div>
+  </section>
+
+  <section class="style" id="pot" data-bg="#ff86bd" data-ink="#2b0015" data-mode="demo" data-who="itzrealme" data-foe="flowtives">
+    <h2>ItzRealMe</h2>
+    <div class="panel glass">
+      <h3>Netherite pot</h3>
+      <p>Hit, hit, hit, then break a healing potion at the feet while they fly back. Top of the MCPVPHUB ranking when we looked in December 2026.</p>
+      <ul class="kit"><li><img src="mc/item/netherite_sword.png" alt="">Netherite sword</li><li><span class="potion"></span>Healing potions</li><li><img src="mc/item/totem_of_undying.png" alt="">Totem</li></ul>
+      <p class="src"><a href="https://www.mcpvphub.com/player/ItzRealMe">The ranking</a> <a href="https://www.mcpvphub.com/guides/pot-pvp-guide">How pot fights work</a></p>
+    </div>
+  </section>
+
+  <section class="style" id="sword" data-bg="#35cbff" data-ink="#00202b" data-mode="demo" data-who="flowtives" data-foe="clownpierce">
+    <h2>Flowtives</h2>
+    <div class="panel glass">
+      <h3>Sword</h3>
+      <p>Sprint in, hit, reset, hit again before they land. Flowtives plays every mode. This is the sword.</p>
+      <ul class="kit"><li><img src="mc/item/netherite_sword.png" alt="">Netherite sword</li><li><img src="mc/item/totem_of_undying.png" alt="">Totem</li></ul>
+      <p class="src"><a href="https://www.youtube.com/watch?v=gsRmud-Fe34">Watch the real thing: sword training</a></p>
+    </div>
+  </section>
+
+  <section class="pick" id="pick" data-bg="#0c0c10" data-ink="#ffffff" data-mode="pick">
+    <h2>Pick a fight</h2>
+    <div class="glass corners">
+      <div class="row" role="group" aria-label="Left fighter"></div>
+      <button class="go" type="button">Fight</button>
+      <div class="row" role="group" aria-label="Right fighter"></div>
+    </div>
+    <p class="sr" role="status"></p>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</strong> Minecraft's textures and models belong to them.</p>
+  <p>A free fan site. The players shown have nothing to do with it. Skins are theirs, as worn in December 2026. The fights are animated here, and who wins is up to chance.</p>
+</footer>
+</body>
+</html>
